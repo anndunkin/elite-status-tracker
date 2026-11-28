@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+### Security
+- Added Electron Builder's `minimatch` 11.0.1 override; preserved the existing `keyv` and `cacheable-request` pins.
+
+### Changed
+- Updated React Router DOM from 7.18.5 to 7.18.7.
+
+### Validation
+- `npm audit` reports zero vulnerabilities; all 247 tests and the production build pass.
+
 ## [1.8.3] - 2026-11-02
 
 ### Security
