@@ -10,6 +10,8 @@ rules against each program's published source.
 Built with **Electron + React + TypeScript + Vite** and a local **SQLite**
 database (better-sqlite3). All data stays on your machine.
 
+**Current release: v1.8.4**
+
 ## Tracked programs
 
 Airlines: American AAdvantage, Delta SkyMiles, Alaska / Atmos Rewards,
@@ -46,6 +48,8 @@ Starwood Preferred Guest, Fairmont President's Club, Virgin Atlantic Flying Club
 
 ## Development
 
+Use Node.js 22 for development and Windows release builds.
+
 ```bash
 npm install
 npm run dev          # Vite + Electron in watch mode
@@ -60,10 +64,9 @@ Vite 8.2.1, Vitest 4.1.10, Tailwind CSS 4.3.3, and TypeScript 7.0.2. The
 toolchain migration includes the Vite/Rolldown configuration, Tailwind 4
 PostCSS/CSS configuration, and Vitest 4 test-environment configuration.
 
-`better-sqlite3` intentionally remains on the stable 12.11.1 line because
-13.x is known to segfault in the current Node 20 sandbox. `jsdom` is on
-29.1.1, the newest release compatible with the current Node 20 runtime;
-jsdom 30 requires Node 22.22.2 or later.
+`better-sqlite3` remains on the validated 12.11.1 line; the Windows release
+workflow rebuilds its binding for Electron. `jsdom` remains at 29.1.1 in this
+release; upgrading it to a newer major was not part of this dependency patch.
 
 ## Building the Windows installer
 

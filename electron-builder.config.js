@@ -50,6 +50,9 @@ module.exports = {
     createStartMenuShortcut: true,
     shortcutName: "Elite Status Tracker",
     deleteAppDataOnUninstall: false,
+    installerIcon: "assets/icon.ico",
+    uninstallerIcon: "assets/icon.ico",
+    installerHeaderIcon: "assets/icon.ico",
     include: "scripts/installer.nsh"
   },
   mac: {
