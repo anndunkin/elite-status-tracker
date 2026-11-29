@@ -2,11 +2,17 @@
 
 ## [Unreleased]
 
+## [1.8.4] - 2026-11-29
+
 ### Security
 - Added Electron Builder's `minimatch` 11.0.1 override; preserved the existing `keyv` and `cacheable-request` pins.
 
 ### Changed
 - Updated React Router DOM from 7.18.5 to 7.18.7.
+- Set explicit custom icons for the packaged executable, installer, and uninstaller.
+
+### Documentation
+- Updated the README current release and Node.js build requirement.
 
 ### Validation
 - `npm audit` reports zero vulnerabilities; all 247 tests and the production build pass.
