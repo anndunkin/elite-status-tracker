@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [1.8.5] - 2026-11-30
+
+### Maintenance
+- Bumped the release version for a fresh Windows installer; no application behavior or runtime dependency changes.
+
+### Validation
+- Hardened the Windows installer repair test to wait for application shutdown before removing the executable.
+
 ## [1.8.4] - 2026-11-29
 
 ### Security
