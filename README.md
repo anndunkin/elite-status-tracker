@@ -10,7 +10,7 @@ rules against each program's published source.
 Built with **Electron + React + TypeScript + Vite** and a local **SQLite**
 database (better-sqlite3). All data stays on your machine.
 
-**Current release: v1.8.4**
+**Current release: v1.8.5**
 
 ## Tracked programs
 
