@@ -10,7 +10,7 @@ rules against each program's published source.
 Built with **Electron + React + TypeScript + Vite** and a local **SQLite**
 database (better-sqlite3). All data stays on your machine.
 
-**Current release: v1.8.6**
+**Current release: v1.8.7**
 
 ## Tracked programs
 
@@ -59,14 +59,13 @@ npm run build        # renderer + electron main
 
 ## Dependency modernization (v1.6.1)
 
-The application now uses Electron 44.13.3 (since v1.8.6), React 19.2.8, React Router 7.18.2,
+The application now uses Electron 45.8.2 (since v1.8.7), React 19.2.8, React Router 7.18.2,
 Vite 8.2.1, Vitest 4.1.10, Tailwind CSS 4.3.3, and TypeScript 7.0.2. The
 toolchain migration includes the Vite/Rolldown configuration, Tailwind 4
 PostCSS/CSS configuration, and Vitest 4 test-environment configuration.
 
-`better-sqlite3` remains on the validated 12.11.1 line; the Windows release
-workflow rebuilds its binding for Electron. That version does not compile
-against Electron 45, so moving past Electron 44 requires the 13.x upgrade first. `jsdom` remains at 29.1.1 in this
+`better-sqlite3` is on 13.x (since v1.8.7). It ships one Node-API binary that
+works across Node.js and Electron versions, so no Electron rebuild is needed. `jsdom` remains at 29.1.1 in this
 release; upgrading it to a newer major was not part of this dependency patch.
 
 ## Building the Windows installer
@@ -76,9 +75,8 @@ npm run electron:build          # produces dist-installer/*.exe (+ .zip)
 bash build/sign.sh              # code-signs the installer with the self-signed cert
 ```
 
-The native `better_sqlite3.node` for Windows is injected from
-`prebuilt-win32-x64/` by `scripts/afterPack.js` during packaging (no native
-rebuild required).
+The native SQLite binary comes from the `better-sqlite3` npm package. Installing
+or testing the project requires Node.js 22 or later.
 
 ## Data & privacy
 

@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [1.8.7] - 2026-12-27
+
+### Changed
+- Updated `better-sqlite3` from 12.11.1 to 13.2.0 and Electron from 44.13.3 to 45.8.2.
+- The installer now uses the SQLite binary published with `better-sqlite3`. Removed the vendored Windows binary, its packaging hook and the Electron rebuild step.
+
+### Validation
+- The Windows workflow checks that the packaged SQLite binary matches the published one.
+
 ## [1.8.6] - 2026-12-27
 
 ### Security
