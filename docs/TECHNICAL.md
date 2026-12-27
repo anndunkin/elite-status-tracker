@@ -180,8 +180,8 @@ A brand-new database therefore starts with zero trips.
 - `electron-builder` with an NSIS installer (+ zip), x64. Build the Windows
   targets explicitly with `npx electron-builder --config electron-builder.config.js --win`
   (electron-builder otherwise defaults to the host platform).
-- `scripts/afterPack.js` injects the prebuilt `better_sqlite3.node`
-  (`prebuilt-win32-x64/`) into `app.asar.unpacked` — no native rebuild.
+- `better-sqlite3` 13.x ships its own Node-API binary. Packaging unpacks the target
+  platform's file from `prebuilds/` into `app.asar.unpacked` — no native rebuild.
 - `scripts/copy-electron-assets.js` copies any runtime JSON assets next to the
   compiled main inside the asar. As of v1.2 there are none (the historical seed
   JSON was removed from the active build), but the hook is retained for future use.
