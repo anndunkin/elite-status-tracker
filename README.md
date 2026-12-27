@@ -10,7 +10,7 @@ rules against each program's published source.
 Built with **Electron + React + TypeScript + Vite** and a local **SQLite**
 database (better-sqlite3). All data stays on your machine.
 
-**Current release: v1.8.5**
+**Current release: v1.8.6**
 
 ## Tracked programs
 
@@ -59,13 +59,14 @@ npm run build        # renderer + electron main
 
 ## Dependency modernization (v1.6.1)
 
-The application now uses Electron 43.4.0, React 19.2.8, React Router 7.18.2,
+The application now uses Electron 44.13.3 (since v1.8.6), React 19.2.8, React Router 7.18.2,
 Vite 8.2.1, Vitest 4.1.10, Tailwind CSS 4.3.3, and TypeScript 7.0.2. The
 toolchain migration includes the Vite/Rolldown configuration, Tailwind 4
 PostCSS/CSS configuration, and Vitest 4 test-environment configuration.
 
 `better-sqlite3` remains on the validated 12.11.1 line; the Windows release
-workflow rebuilds its binding for Electron. `jsdom` remains at 29.1.1 in this
+workflow rebuilds its binding for Electron. That version does not compile
+against Electron 45, so moving past Electron 44 requires the 13.x upgrade first. `jsdom` remains at 29.1.1 in this
 release; upgrading it to a newer major was not part of this dependency patch.
 
 ## Building the Windows installer
