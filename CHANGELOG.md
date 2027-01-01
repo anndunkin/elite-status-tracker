@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [1.8.8] - 2027-01-01
+
+### Security
+- Updated Electron from 45.8.2 to 45.8.3.
+- Patched packages used to build and package the app: `minimatch` 11.0.31, `tar` 8.2.3 and `js-yaml` 4.3.3.
+- The npm audit reports no known vulnerabilities.
+
+### Validation
+- The Windows installer test now follows American's March to February status year. It failed in January because it expected an April trip to count right away. The app itself was correct.
+
 ## [1.8.7] - 2026-12-27
 
 ### Changed

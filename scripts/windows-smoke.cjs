@@ -30,10 +30,14 @@ async function launch(checkNew, seed = false) {
     dbPath = currentDb;
     if (seed) {
       await page.evaluate(async () => {
-        const year = new Date().getFullYear();
-        await window.api.trips.create({ label: 'Installer QA retention', start_date: `${year}-04-01`, status: 'completed',
+        const now = new Date();
+        const year = now.getUTCFullYear();
+        // American's status year runs March to February, so January and February
+        // still belong to the year that began the previous March.
+        const aaYear = now.getUTCMonth() <= 1 ? year - 1 : year;
+        await window.api.trips.create({ label: 'Installer QA retention', start_date: `${aaYear}-04-01`, status: 'completed',
           entries: [{ program_id: 'aa', is_estimate: false, metric_values: { points: 25000 } }] });
-        await window.api.trips.create({ label: 'Installer QA forecast', start_date: `${year}-10-01`, status: 'planned',
+        await window.api.trips.create({ label: 'Installer QA forecast', start_date: `${aaYear}-10-01`, status: 'planned',
           entries: [{ program_id: 'aa', is_estimate: true, metric_values: { points: 150000 } }] });
         await window.api.trips.create({ label: 'Installer QA top status', start_date: `${year}-04-01`, status: 'completed',
           entries: [{ program_id: 'dl', is_estimate: false, metric_values: { mqd: 30000 } }] });
