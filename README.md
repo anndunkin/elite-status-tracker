@@ -10,7 +10,7 @@ rules against each program's published source.
 Built with **Electron + React + TypeScript + Vite** and a local **SQLite**
 database (better-sqlite3). All data stays on your machine.
 
-**Current release: v1.8.7**
+**Current release: v1.8.8**
 
 ## Tracked programs
 
@@ -59,7 +59,7 @@ npm run build        # renderer + electron main
 
 ## Dependency modernization (v1.6.1)
 
-The application now uses Electron 45.8.2 (since v1.8.7), React 19.2.8, React Router 7.18.2,
+The application now uses Electron 45.8.3 (since v1.8.8), React 19.2.8, React Router 7.18.2,
 Vite 8.2.1, Vitest 4.1.10, Tailwind CSS 4.3.3, and TypeScript 7.0.2. The
 toolchain migration includes the Vite/Rolldown configuration, Tailwind 4
 PostCSS/CSS configuration, and Vitest 4 test-environment configuration.
