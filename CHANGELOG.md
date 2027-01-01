@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Updated build and test tools: `@tailwindcss/postcss` 4.3.5, `@testing-library/user-event` 14.6.15, `@types/node` 26.6.12, `@types/react` 19.3.4, `@vitejs/plugin-react` 6.4.0, `autoprefixer` 10.7.1, `concurrently` 10.1.0, `tailwindcss` 4.3.5 and `typescript` 7.1.2.
+
 ## [1.8.8] - 2027-01-01
 
 ### Security
