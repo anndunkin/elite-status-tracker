@@ -48,7 +48,7 @@ Starwood Preferred Guest, Fairmont President's Club, Virgin Atlantic Flying Club
 
 ## Development
 
-Use Node.js 22 for development and Windows release builds.
+Use Node.js 24 for development and Windows release builds.
 
 ```bash
 npm install
