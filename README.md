@@ -65,8 +65,8 @@ toolchain migration includes the Vite/Rolldown configuration, Tailwind 4
 PostCSS/CSS configuration, and Vitest 4 test-environment configuration.
 
 `better-sqlite3` is on 13.x (since v1.8.7). It ships one Node-API binary that
-works across Node.js and Electron versions, so no Electron rebuild is needed. `jsdom` remains at 29.1.1 in this
-release; upgrading it to a newer major was not part of this dependency patch.
+works across Node.js and Electron versions, so no Electron rebuild is needed.
+Tests now run on Vitest 5 and `jsdom` 31, which needs Node.js 22.22.2 or later.
 
 ## Building the Windows installer
 
